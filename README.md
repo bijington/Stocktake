@@ -26,7 +26,7 @@ For other targets, choose `net11.0-android` on a camera-enabled Android device, 
 
 | Storage bin · BIN-101 | Packing tape · TAPE-204 | Work gloves · GLOVE-310 |
 | --- | --- | --- |
-| ![QR code for BIN-101](StocktakeSample/labels/bin-101.png) | ![QR code for TAPE-204](StocktakeSample/labels/tape-204.png) | ![QR code for GLOVE-310](lStocktakeSample/abels/glove-310.png) |
+| ![QR code for BIN-101](StocktakeSample/labels/bin-101.png) | ![QR code for TAPE-204](StocktakeSample/labels/tape-204.png) | ![QR code for GLOVE-310](lStocktakeSample/labels/glove-310.png) |
 
 ## Find the camera examples
 
