@@ -26,14 +26,14 @@ For other targets, choose `net11.0-android` on a camera-enabled Android device, 
 
 | Storage bin · BIN-101 | Packing tape · TAPE-204 | Work gloves · GLOVE-310 |
 | --- | --- | --- |
-| ![QR code for BIN-101](labels/bin-101.png) | ![QR code for TAPE-204](labels/tape-204.png) | ![QR code for GLOVE-310](labels/glove-310.png) |
+| ![QR code for BIN-101](StocktakeSample/labels/bin-101.png) | ![QR code for TAPE-204](StocktakeSample/labels/tape-204.png) | ![QR code for GLOVE-310](lStocktakeSample/abels/glove-310.png) |
 
 ## Find the camera examples
 
-- [SharedQrCodeScenario.cs](SharedQrCodeScenario.cs) reads grayscale frames through `FrameAnalysisCameraScenario` and decodes QR codes using ZXing.Net.
-- [QrCodeScenario.cs](QrCodeScenario.cs) uses `PlatformCameraScenario` to add an AVFoundation metadata output. On iOS or Mac Catalyst, select **Native · AVFoundation** to scan the same labels through it.
-- [ResizePhotoEffect.cs](ResizePhotoEffect.cs) resizes upright JPEGs to fit within 1,024 pixels on the longest edge. Small photos and photos with a non-default EXIF orientation keep their original bytes.
-- [SaturationPreviewEffect.cs](SaturationPreviewEffect.cs) changes the viewfinder on Android 12 and later, iOS, and Mac Catalyst. Start the photo camera, drag the slider to zero, and take a damage photo to see that the saved photo retains its original colors.
+- [SharedQrCodeScenario.cs](StocktakeSample/SharedQrCodeScenario.cs) reads grayscale frames through `FrameAnalysisCameraScenario` and decodes QR codes using ZXing.Net.
+- [QrCodeScenario.cs](StocktakeSample/QrCodeScenario.cs) uses `PlatformCameraScenario` to add an AVFoundation metadata output. On iOS or Mac Catalyst, select **Native · AVFoundation** to scan the same labels through it.
+- [ResizePhotoEffect.cs](StocktakeSample/ResizePhotoEffect.cs) resizes upright JPEGs to fit within 1,024 pixels on the longest edge. Small photos and photos with a non-default EXIF orientation keep their original bytes.
+- [SaturationPreviewEffect.cs](StocktakeSample/SaturationPreviewEffect.cs) changes the viewfinder on Android 12 and later, iOS, and Mac Catalyst. Start the photo camera, drag the slider to zero, and take a damage photo to see that the saved photo retains its original colors.
 
 [Camera v9.0.0 release notes](https://github.com/CommunityToolkit/Maui/releases#release-9.0.0-camera)
 
